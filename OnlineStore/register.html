@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Register - Online Store</title>
+</head>
+<body>
+    <header>
+        <h1>TechGear Pro Supply</h1>
+        <nav>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="products.html">Browse Products</a></li>
+                <li><a href="product-details.html">Product Details</a></li>
+                <li><a href="about.html">About Us</a></li>
+                <li><a href="register.html">Register Account</a></li>
+                <li><a href="contact.html">Contact Us</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <hr>
+
+    <main>
+        <section>
+            <h2>Create Your Procurement Account</h2>
+            <p>Register your corporate or personal profile to access volume-tiered pricing configurations and automated purchase logs.</p>
+
+            <form action="#" method="POST">
+                
+                <!-- Fieldset 1: Account Access Credentials -->
+                <fieldset>
+                    <legend>Security Access Setup</legend>
+                    <p>
+                        <label for="username">Username Configuration:</label><br>
+                        <input type="text" id="username" name="username" required placeholder="e.g., engineer_alpha">
+                    </p>
+                    <p>
+                        <label for="password">Password:</label><br>
+                        <input type="password" id="password" name="password" required>
+                    </p>
+                    <p>
+                        <label for="confirmPassword">Confirm Password:</label><br>
+                        <input type="password" id="confirmPassword" name="confirmPassword" required>
+                    </p>
+                </fieldset>
+
+                <br>
+
+                <!-- Fieldset 2: Profile Specifications -->
+                <fieldset>
+                    <legend>Personal &amp; Contact Specifications</legend>
+                    <p>
+                        <label for="fullName">Full Legal Name:</label><br>
+                        <input type="text" id="fullName" name="fullName" required placeholder="John Doe">
+                    </p>
+                    <p>
+                        <label for="dob">Date of Birth:</label><br>
+                        <input type="date" id="dob" name="dob" required>
+                    </p>
+                    <p>
+                        <label>Gender Identification:</label><br>
+                        <input type="radio" id="genderMale" name="gender" value="male">
+                        <label for="genderMale">Male</label>
+                        <input type="radio" id="genderFemale" name="gender" value="female">
+                        <label for="genderFemale">Female</label>
+                        <input type="radio" id="genderOther" name="gender" value="other">
+                        <label for="genderOther">Other</label>
+                    </p>
+                    <p>
+                        <label for="email">Corporate Email Address:</label><br>
+                        <input type="email" id="email" name="email" required placeholder="name@enterprise.com">
+                    </p>
+                    <p>
+                        <label for="phone">Primary Phone Number:</label><br>
+                        <input type="tel" id="phone" name="phone" placeholder="+968 9000 0000">
+                    </p>
+                </fieldset>
+
+                <br>
+
+                <!-- Fieldset 3: Logistics Data -->
+                <fieldset>
+                    <legend>Global Shipping &amp; Logistics Destinations</legend>
+                    <p>
+                        <label for="country">Country of Operations:</label><br>
+                        <select id="country" name="country">
+                            <option value="om">Oman</option>
+                            <option value="ae">United Arab Emirates</option>
+                            <option value="sa">Saudi Arabia</option>
+                            <option value="qa">Qatar</option>
+                            <option value="us">United States</option>
+                            <option value="uk">United Kingdom</option>
+                        </select>
+                    </p>
+                    <p>
+                        <label for="shippingAddress">Detailed Shipping Address:</label><br>
+                        <textarea id="shippingAddress" name="shippingAddress" rows="5" cols="45" required placeholder="Building name/number, Office suite, Street grid details..."></textarea>
+                    </p>
+                </fieldset>
+
+                <p>
+                    <input type="checkbox" id="terms" name="terms" required>
+                    <label for="terms">I explicitly verify that all provided data is true and agree to our global hardware trade regulations.</label>
+                </p>
+
+                <p>
+                    <button type="submit">Complete Customer Registration</button>
+                </p>
+
+            </form>
+        </section>
+    </main>
+
+    <hr>
+
+    <footer>
+        <p>&copy; 2026 TechGear Pro Supply. All rights reserved. | Corporate Support: operations@techgearpro.com</p>
+        <p>
+            Follow our updates: 
+            <a href="https://www.linkedin.com" target="_blank">LinkedIn</a> | 
+            <a href="https://www.github.com" target="_blank">GitHub</a>
+        </p>
+    </footer>
+</body>
+</html>

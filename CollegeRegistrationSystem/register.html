@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Register - Excellence College Registration</title>
+</head>
+<body>
+    <header>
+        <h1>Excellence College</h1>
+        <nav>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About Us</a></li>
+                <li><a href="programs.html">Academic Programs</a></li>
+                <li><a href="schedule.html">Course Schedule</a></li>
+                <li><a href="register.html">Online Registration</a></li>
+                <li><a href="contact.html">Contact Us</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <hr>
+
+    <main>
+        <section>
+            <h2>Student Enrollment Form</h2>
+            <p>Please review your administrative information closely before submitting data to our systems.</p>
+
+            <form action="#" method="POST">
+                
+                <fieldset>
+                    <legend>Personal Information</legend>
+                    <p>
+                        <label for="fullName">Full Name:</label><br>
+                        <input type="text" id="fullName" name="fullName" required placeholder="John Doe">
+                    </p>
+                    <p>
+                        <label for="dob">Date of Birth:</label><br>
+                        <input type="date" id="dob" name="dob" required>
+                    </p>
+                    <p>
+                        <label>Gender:</label><br>
+                        <input type="radio" id="genderMale" name="gender" value="male">
+                        <label for="genderMale">Male</label>
+                        <input type="radio" id="genderFemale" name="gender" value="female">
+                        <label for="genderFemale">Female</label>
+                    </p>
+                    <p>
+                        <label for="address">Mailing Address:</label><br>
+                        <textarea id="address" name="address" rows="4" cols="40" placeholder="Street name, City, Postal Code..."></textarea>
+                    </p>
+                </fieldset>
+
+                <br>
+
+                <fieldset>
+                    <legend>Academic & Contact Information</legend>
+                    <p>
+                        <label for="studentId">Student ID Number (If returning):</label><br>
+                        <input type="text" id="studentId" name="studentId" placeholder="e.g., MEC-2025">
+                    </p>
+                    <p>
+                        <label for="email">Email Address:</label><br>
+                        <input type="email" id="email" name="email" required placeholder="student@example.com">
+                    </p>
+                    <p>
+                        <label for="phone">Phone Number:</label><br>
+                        <input type="tel" id="phone" name="phone" placeholder="+968 9000 0000">
+                    </p>
+                    <p>
+                        <label for="programSelect">Program Selection:</label><br>
+                        <select id="programSelect" name="programSelect">
+                            <option value="electronics-instrumentation">Electronics and Instrumentation Engineering</option>
+                            <option value="backend-software">Backend Software Engineering (Java/Spring Boot)</option>
+                            <option value="telecom-infrastructure">Telecommunications & Network Infrastructure</option>
+                            <option value="industrial-automation">Industrial Automation Systems</option>
+                            <option value="database-architecture">Database Systems & Architecture</option>
+                        </select>
+                    </p>
+                </fieldset>
+
+                <p>
+                    <input type="checkbox" id="terms" name="terms" required>
+                    <label for="terms">I agree to the academic terms, financial structures, and conditions of Excellence College.</label>
+                </p>
+
+                <p>
+                    <button type="submit">Complete Academic Registration</button>
+                </p>
+
+            </form>
+        </section>
+    </main>
+
+    <hr>
+
+    <footer>
+        <p>&copy; 2026 Excellence College. All rights reserved. | Registrar Email: registrar@excellence.edu | Academic Year: 2026-2027</p>
+    </footer>
+</body>
+</html>
